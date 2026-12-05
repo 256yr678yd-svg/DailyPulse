@@ -548,3 +548,24 @@ input {
         transition: none !important;
     }
 }
+/* PDF PAGES */
+.pdf-section {
+    padding-top: 2.5rem;
+}
+
+.pdf-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1.5rem;
+    margin: 0 0 1.2rem;
+}
+
+.pdf-viewer {
+    display: block;
+    width: 100%;
+    height: 80vh;
+    border: 1px solid var(--line);
+    background: var(--white);
+    margin-bottom: 1.2rem;
+}

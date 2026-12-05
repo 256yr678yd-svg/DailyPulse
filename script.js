@@ -87,7 +87,7 @@
 
         // On a story page there are no cards, so send the search to the front page
         if (!newsCards.length) {
-            location.href = "index.html?q=" + encodeURIComponent(searchInput.value.trim());
+            location.href = "more-info.html?q=" + encodeURIComponent(searchInput.value.trim());
             return;
         }
 
